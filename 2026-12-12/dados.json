@@ -129,7 +129,14 @@
    "pontos": 3
   }
  ],
- "emJogo": [],
+ "emJogo": [
+  {
+   "mesa": 1,
+   "a": "Leandro M. / João P.",
+   "b": "Adalberto / Léo",
+   "rodada": 4
+  }
+ ],
  "resultados": [
   {
    "rodada": 3,
@@ -705,8 +712,8 @@
    "melhorDe": 5
   }
  ],
- "atualizadoEm": "2026-12-12T16:13:41.889Z",
- "conferidoEm": "2026-12-12T16:13:41.889Z",
+ "atualizadoEm": "2026-12-12T16:18:45.979Z",
+ "conferidoEm": "2026-12-12T16:18:45.979Z",
  "formato": "liga",
  "duplas": true,
  "classificam": 4,
