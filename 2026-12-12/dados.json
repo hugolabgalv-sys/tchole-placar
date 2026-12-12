@@ -6,7 +6,7 @@
  "data": "2026-12-12",
  "finalizado": false,
  "total": 28,
- "jogados": 15,
+ "jogados": 17,
  "classificacao": [
   {
    "pos": 1,
@@ -41,32 +41,32 @@
   {
    "pos": 4,
    "nome": "Carenato / Renatinho",
-   "j": 2,
+   "j": 3,
    "v": 2,
-   "d": 0,
-   "setsPro": 6,
-   "setsContra": 1,
-   "pontos": 4
+   "d": 1,
+   "setsPro": 7,
+   "setsContra": 4,
+   "pontos": 5
   },
   {
    "pos": 5,
-   "nome": "Marcos / Otávio",
+   "nome": "Carlos V. / David V.",
    "j": 3,
-   "v": 1,
-   "d": 2,
-   "setsPro": 7,
+   "v": 2,
+   "d": 1,
+   "setsPro": 6,
    "setsContra": 6,
-   "pontos": 4
+   "pontos": 5
   },
   {
    "pos": 6,
    "nome": "Hugo L. / Henrique G.",
-   "j": 3,
+   "j": 4,
    "v": 1,
-   "d": 2,
-   "setsPro": 4,
-   "setsContra": 6,
-   "pontos": 4
+   "d": 3,
+   "setsPro": 6,
+   "setsContra": 9,
+   "pontos": 5
   },
   {
    "pos": 7,
@@ -80,6 +80,16 @@
   },
   {
    "pos": 8,
+   "nome": "Marcos / Otávio",
+   "j": 3,
+   "v": 1,
+   "d": 2,
+   "setsPro": 7,
+   "setsContra": 6,
+   "pontos": 4
+  },
+  {
+   "pos": 9,
    "nome": "Mateus M. / Daniel M.",
    "j": 2,
    "v": 1,
@@ -89,8 +99,8 @@
    "pontos": 3
   },
   {
-   "pos": 9,
-   "nome": "Carlos V. / David V.",
+   "pos": 10,
+   "nome": "Adalberto / Léo",
    "j": 2,
    "v": 1,
    "d": 1,
@@ -99,7 +109,7 @@
    "pontos": 3
   },
   {
-   "pos": 10,
+   "pos": 11,
    "nome": "Joel D. / Laís",
    "j": 3,
    "v": 0,
@@ -109,7 +119,7 @@
    "pontos": 3
   },
   {
-   "pos": 11,
+   "pos": 12,
    "nome": "Leandro M. / João P.",
    "j": 2,
    "v": 0,
@@ -117,33 +127,72 @@
    "setsPro": 0,
    "setsContra": 6,
    "pontos": 2
-  },
-  {
-   "pos": 12,
-   "nome": "Adalberto / Léo",
-   "j": 1,
-   "v": 0,
-   "d": 1,
-   "setsPro": 0,
-   "setsContra": 3,
-   "pontos": 1
   }
  ],
- "emJogo": [
+ "emJogo": [],
+ "resultados": [
   {
-   "mesa": 2,
+   "rodada": 3,
    "a": "Adalberto / Léo",
    "b": "Hugo L. / Henrique G.",
-   "rodada": 3
+   "setsA": 3,
+   "setsB": 2,
+   "parciais": [
+    [
+     11,
+     2
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     6,
+     11
+    ],
+    [
+     6,
+     11
+    ],
+    [
+     11,
+     6
+    ]
+   ],
+   "vencedor": "A",
+   "wo": false,
+   "fim": "2026-12-12T15:47:22.723Z",
+   "melhorDe": 5
   },
   {
-   "mesa": 4,
+   "rodada": 3,
    "a": "Carlos V. / David V.",
    "b": "Carenato / Renatinho",
-   "rodada": 3
-  }
- ],
- "resultados": [
+   "setsA": 3,
+   "setsB": 1,
+   "parciais": [
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     11,
+     8
+    ]
+   ],
+   "vencedor": "A",
+   "wo": false,
+   "fim": "2026-12-12T15:44:46.184Z",
+   "melhorDe": 5
+  },
   {
    "rodada": 4,
    "a": "Marcos / Otávio",
@@ -552,8 +601,8 @@
    "melhorDe": 5
   }
  ],
- "atualizadoEm": "2026-12-12T15:43:19.551Z",
- "conferidoEm": "2026-12-12T15:43:19.551Z",
+ "atualizadoEm": "2026-12-12T15:48:23.638Z",
+ "conferidoEm": "2026-12-12T15:48:23.638Z",
  "formato": "liga",
  "duplas": true,
  "classificam": 4,
