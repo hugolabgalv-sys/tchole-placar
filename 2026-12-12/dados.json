@@ -149,6 +149,12 @@
    "rodada": 1
   },
   {
+   "mesa": 4,
+   "a": "Carenato / Renatinho",
+   "b": "Joel D. / Laís",
+   "rodada": 1
+  },
+  {
    "mesa": 5,
    "a": "Leandro M. / João P.",
    "b": "Ramón / Márcio",
@@ -156,8 +162,8 @@
   }
  ],
  "resultados": [],
- "atualizadoEm": "2026-12-12T13:57:08.405Z",
- "conferidoEm": "2026-12-12T13:57:08.405Z",
+ "atualizadoEm": "2026-12-12T14:07:12.631Z",
+ "conferidoEm": "2026-12-12T14:07:12.631Z",
  "formato": "liga",
  "duplas": true,
  "classificam": 4,
