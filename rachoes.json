@@ -6,10 +6,14 @@
   "nome": "1° Torneio Pais & Filhos - Duplas",
   "data": "2026-12-12",
   "finalizado": false,
-  "podio": [],
-  "jogados": 26,
+  "podio": [
+   "Leandrinho / David N.",
+   "Alexandre / Bernardo",
+   "Ramón / Márcio e Mateus M. / Daniel M."
+  ],
+  "jogados": 27,
   "total": 27,
-  "conferidoEm": "2026-12-12T17:44:25.563Z"
+  "conferidoEm": "2026-12-12T17:54:30.155Z"
  },
  {
   "id": "16ef4c64-cdd7-4180-906b-94846bd24407",

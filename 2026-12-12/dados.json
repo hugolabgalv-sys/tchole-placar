@@ -6,7 +6,7 @@
  "data": "2026-12-12",
  "finalizado": false,
  "total": 27,
- "jogados": 26,
+ "jogados": 27,
  "classificacao": [
   {
    "pos": 1,
@@ -129,15 +129,7 @@
    "pontos": 4
   }
  ],
- "emJogo": [
-  {
-   "mesa": 1,
-   "a": "Leandrinho / David N.",
-   "b": "Alexandre / Bernardo",
-   "rodada": null,
-   "fase": "Final"
-  }
- ],
+ "emJogo": [],
  "resultados": [
   {
    "rodada": 2,
@@ -792,8 +784,8 @@
    "melhorDe": 5
   }
  ],
- "atualizadoEm": "2026-12-12T17:29:20.498Z",
- "conferidoEm": "2026-12-12T17:44:25.563Z",
+ "atualizadoEm": "2026-12-12T17:54:30.155Z",
+ "conferidoEm": "2026-12-12T17:54:30.155Z",
  "formato": "liga",
  "duplas": true,
  "classificam": 4,
@@ -863,15 +855,53 @@
    "fase": "Final",
    "a": "Leandrinho / David N.",
    "b": "Alexandre / Bernardo",
-   "estado": "em_jogo",
-   "mesa": 1,
-   "setsA": 0,
-   "setsB": 0,
-   "parciais": [],
-   "vencedor": null,
+   "estado": "encerrado",
+   "mesa": null,
+   "setsA": 3,
+   "setsB": 2,
+   "parciais": [
+    [
+     11,
+     9
+    ],
+    [
+     13,
+     11
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     11,
+     8
+    ]
+   ],
+   "vencedor": "A",
    "wo": false,
    "melhorDe": 5
   }
  ],
- "podio": []
+ "podio": [
+  {
+   "pos": 1,
+   "nome": "Leandrinho / David N."
+  },
+  {
+   "pos": 2,
+   "nome": "Alexandre / Bernardo"
+  },
+  {
+   "pos": 3,
+   "nome": "Ramón / Márcio"
+  },
+  {
+   "pos": 3,
+   "nome": "Mateus M. / Daniel M."
+  }
+ ]
 }
