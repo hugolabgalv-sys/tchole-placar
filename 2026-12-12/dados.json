@@ -6,7 +6,7 @@
  "data": "2026-12-12",
  "finalizado": false,
  "total": 28,
- "jogados": 14,
+ "jogados": 15,
  "classificacao": [
   {
    "pos": 1,
@@ -20,6 +20,16 @@
   },
   {
    "pos": 2,
+   "nome": "Ramón / Márcio",
+   "j": 3,
+   "v": 3,
+   "d": 0,
+   "setsPro": 9,
+   "setsContra": 2,
+   "pontos": 6
+  },
+  {
+   "pos": 3,
    "nome": "Alexandre / Bernardo",
    "j": 3,
    "v": 2,
@@ -27,16 +37,6 @@
    "setsPro": 6,
    "setsContra": 3,
    "pontos": 5
-  },
-  {
-   "pos": 3,
-   "nome": "Ramón / Márcio",
-   "j": 2,
-   "v": 2,
-   "d": 0,
-   "setsPro": 6,
-   "setsContra": 0,
-   "pontos": 4
   },
   {
    "pos": 4,
@@ -50,6 +50,16 @@
   },
   {
    "pos": 5,
+   "nome": "Marcos / Otávio",
+   "j": 3,
+   "v": 1,
+   "d": 2,
+   "setsPro": 7,
+   "setsContra": 6,
+   "pontos": 4
+  },
+  {
+   "pos": 6,
    "nome": "Hugo L. / Henrique G.",
    "j": 3,
    "v": 1,
@@ -59,7 +69,7 @@
    "pontos": 4
   },
   {
-   "pos": 6,
+   "pos": 7,
    "nome": "Jackson / Daniel",
    "j": 3,
    "v": 1,
@@ -69,18 +79,8 @@
    "pontos": 4
   },
   {
-   "pos": 7,
-   "nome": "Mateus M. / Daniel M.",
-   "j": 2,
-   "v": 1,
-   "d": 1,
-   "setsPro": 5,
-   "setsContra": 3,
-   "pontos": 3
-  },
-  {
    "pos": 8,
-   "nome": "Marcos / Otávio",
+   "nome": "Mateus M. / Daniel M.",
    "j": 2,
    "v": 1,
    "d": 1,
@@ -137,12 +137,6 @@
    "rodada": 3
   },
   {
-   "mesa": 3,
-   "a": "Marcos / Otávio",
-   "b": "Ramón / Márcio",
-   "rodada": 4
-  },
-  {
    "mesa": 4,
    "a": "Carlos V. / David V.",
    "b": "Carenato / Renatinho",
@@ -150,6 +144,39 @@
   }
  ],
  "resultados": [
+  {
+   "rodada": 4,
+   "a": "Marcos / Otávio",
+   "b": "Ramón / Márcio",
+   "setsA": 2,
+   "setsB": 3,
+   "parciais": [
+    [
+     13,
+     11
+    ],
+    [
+     6,
+     11
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     11,
+     13
+    ],
+    [
+     5,
+     11
+    ]
+   ],
+   "vencedor": "B",
+   "wo": false,
+   "fim": "2026-12-12T15:42:28.913Z",
+   "melhorDe": 5
+  },
   {
    "rodada": 1,
    "a": "Adalberto / Léo",
@@ -525,8 +552,8 @@
    "melhorDe": 5
   }
  ],
- "atualizadoEm": "2026-12-12T15:33:15.119Z",
- "conferidoEm": "2026-12-12T15:33:15.119Z",
+ "atualizadoEm": "2026-12-12T15:43:19.551Z",
+ "conferidoEm": "2026-12-12T15:43:19.551Z",
  "formato": "liga",
  "duplas": true,
  "classificam": 4,
