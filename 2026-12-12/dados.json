@@ -6,7 +6,7 @@
  "data": "2026-12-12",
  "finalizado": false,
  "total": 28,
- "jogados": 10,
+ "jogados": 11,
  "classificacao": [
   {
    "pos": 1,
@@ -50,6 +50,16 @@
   },
   {
    "pos": 5,
+   "nome": "Marcos / Otávio",
+   "j": 2,
+   "v": 1,
+   "d": 1,
+   "setsPro": 5,
+   "setsContra": 3,
+   "pontos": 3
+  },
+  {
+   "pos": 6,
    "nome": "Alexandre / Bernardo",
    "j": 2,
    "v": 1,
@@ -59,7 +69,7 @@
    "pontos": 3
   },
   {
-   "pos": 6,
+   "pos": 7,
    "nome": "Jackson / Daniel",
    "j": 2,
    "v": 1,
@@ -69,7 +79,7 @@
    "pontos": 3
   },
   {
-   "pos": 7,
+   "pos": 8,
    "nome": "Joel D. / Laís",
    "j": 3,
    "v": 0,
@@ -79,7 +89,7 @@
    "pontos": 3
   },
   {
-   "pos": 8,
+   "pos": 9,
    "nome": "Mateus M. / Daniel M.",
    "j": 1,
    "v": 1,
@@ -89,28 +99,18 @@
    "pontos": 2
   },
   {
-   "pos": 9,
-   "nome": "Marcos / Otávio",
-   "j": 1,
-   "v": 0,
-   "d": 1,
-   "setsPro": 2,
-   "setsContra": 3,
-   "pontos": 1
-  },
-  {
    "pos": 10,
-   "nome": "Carlos V. / David V.",
-   "j": 1,
+   "nome": "Leandro M. / João P.",
+   "j": 2,
    "v": 0,
-   "d": 1,
+   "d": 2,
    "setsPro": 0,
-   "setsContra": 3,
-   "pontos": 1
+   "setsContra": 6,
+   "pontos": 2
   },
   {
    "pos": 11,
-   "nome": "Leandro M. / João P.",
+   "nome": "Carlos V. / David V.",
    "j": 1,
    "v": 0,
    "d": 1,
@@ -144,9 +144,9 @@
   },
   {
    "mesa": 3,
-   "a": "Leandro M. / João P.",
-   "b": "Marcos / Otávio",
-   "rodada": 3
+   "a": "Marcos / Otávio",
+   "b": "Ramón / Márcio",
+   "rodada": 4
   },
   {
    "mesa": 5,
@@ -156,6 +156,31 @@
   }
  ],
  "resultados": [
+  {
+   "rodada": 3,
+   "a": "Leandro M. / João P.",
+   "b": "Marcos / Otávio",
+   "setsA": 0,
+   "setsB": 3,
+   "parciais": [
+    [
+     6,
+     11
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     3,
+     11
+    ]
+   ],
+   "vencedor": "B",
+   "wo": false,
+   "fim": "2026-12-12T15:13:19.290Z",
+   "melhorDe": 5
+  },
   {
    "rodada": 4,
    "a": "Hugo L. / Henrique G.",
@@ -423,8 +448,8 @@
    "melhorDe": 5
   }
  ],
- "atualizadoEm": "2026-12-12T15:12:58.342Z",
- "conferidoEm": "2026-12-12T15:12:58.342Z",
+ "atualizadoEm": "2026-12-12T15:18:02.568Z",
+ "conferidoEm": "2026-12-12T15:18:02.568Z",
  "formato": "liga",
  "duplas": true,
  "classificam": 4,
