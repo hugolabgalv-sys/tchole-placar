@@ -4,9 +4,9 @@
  "nome": "Rachão 02 Nov 2026",
  "local": "TM Minas",
  "data": "2026-11-02",
- "finalizado": false,
+ "finalizado": true,
  "total": 40,
- "jogados": 39,
+ "jogados": 40,
  "classificacao": [
   {
    "pos": 1,
@@ -50,13 +50,13 @@
   },
   {
    "pos": 5,
-   "nome": "Thiago M.",
+   "nome": "Igor",
    "j": 5,
-   "v": 3,
-   "d": 2,
-   "setsPro": 9,
-   "setsContra": 6,
-   "pontos": 8
+   "v": 4,
+   "d": 1,
+   "setsPro": 14,
+   "setsContra": 7,
+   "pontos": 9
   },
   {
    "pos": 6,
@@ -70,23 +70,23 @@
   },
   {
    "pos": 7,
-   "nome": "Igor",
-   "j": 4,
+   "nome": "Thiago M.",
+   "j": 5,
    "v": 3,
-   "d": 1,
-   "setsPro": 11,
-   "setsContra": 5,
-   "pontos": 7
+   "d": 2,
+   "setsPro": 9,
+   "setsContra": 6,
+   "pontos": 8
   },
   {
    "pos": 8,
    "nome": "Davi N.",
-   "j": 4,
+   "j": 5,
    "v": 3,
-   "d": 1,
-   "setsPro": 9,
-   "setsContra": 6,
-   "pontos": 7
+   "d": 2,
+   "setsPro": 11,
+   "setsContra": 9,
+   "pontos": 8
   },
   {
    "pos": 9,
@@ -171,6 +171,39 @@
  ],
  "emJogo": [],
  "resultados": [
+  {
+   "rodada": 5,
+   "a": "Igor",
+   "b": "Davi N.",
+   "setsA": 3,
+   "setsB": 2,
+   "parciais": [
+    [
+     5,
+     11
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     5,
+     11
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     16,
+     14
+    ]
+   ],
+   "vencedor": "A",
+   "wo": false,
+   "fim": "2026-11-02T20:56:04.582Z",
+   "melhorDe": 5
+  },
   {
    "rodada": 5,
    "a": "Dani Boy",
@@ -1214,6 +1247,6 @@
    "melhorDe": 5
   }
  ],
- "atualizadoEm": "2026-11-02T20:50:44.070Z",
- "conferidoEm": "2026-11-02T20:50:44.070Z"
+ "atualizadoEm": "2026-12-12T10:48:52.342Z",
+ "conferidoEm": "2026-12-12T10:48:52.342Z"
 }

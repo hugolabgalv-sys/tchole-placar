@@ -5,10 +5,14 @@
   "pasta": "2026-11-02",
   "nome": "Rachão 02 Nov 2026",
   "data": "2026-11-02",
-  "finalizado": false,
-  "podio": [],
-  "jogados": 39,
+  "finalizado": true,
+  "podio": [
+   "Joel D.",
+   "Carenato",
+   "Leandrinho"
+  ],
+  "jogados": 40,
   "total": 40,
-  "conferidoEm": "2026-11-02T20:50:44.070Z"
+  "conferidoEm": "2026-12-12T10:48:52.342Z"
  }
 ]
