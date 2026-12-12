@@ -6,7 +6,7 @@
  "data": "2026-12-12",
  "finalizado": false,
  "total": 28,
- "jogados": 4,
+ "jogados": 5,
  "classificacao": [
   {
    "pos": 1,
@@ -50,6 +50,26 @@
   },
   {
    "pos": 5,
+   "nome": "Jackson / Daniel",
+   "j": 1,
+   "v": 1,
+   "d": 0,
+   "setsPro": 3,
+   "setsContra": 2,
+   "pontos": 2
+  },
+  {
+   "pos": 6,
+   "nome": "Marcos / Otávio",
+   "j": 1,
+   "v": 0,
+   "d": 1,
+   "setsPro": 2,
+   "setsContra": 3,
+   "pontos": 1
+  },
+  {
+   "pos": 7,
    "nome": "Carlos V. / David V.",
    "j": 1,
    "v": 0,
@@ -59,7 +79,7 @@
    "pontos": 1
   },
   {
-   "pos": 6,
+   "pos": 8,
    "nome": "Hugo L. / Henrique G.",
    "j": 1,
    "v": 0,
@@ -69,7 +89,7 @@
    "pontos": 1
   },
   {
-   "pos": 7,
+   "pos": 9,
    "nome": "Joel D. / Laís",
    "j": 1,
    "v": 0,
@@ -79,7 +99,7 @@
    "pontos": 1
   },
   {
-   "pos": 8,
+   "pos": 10,
    "nome": "Leandro M. / João P.",
    "j": 1,
    "v": 0,
@@ -89,28 +109,8 @@
    "pontos": 1
   },
   {
-   "pos": 9,
-   "nome": "Leandrinho / David N.",
-   "j": 0,
-   "v": 0,
-   "d": 0,
-   "setsPro": 0,
-   "setsContra": 0,
-   "pontos": 0
-  },
-  {
-   "pos": 10,
-   "nome": "Jackson / Daniel",
-   "j": 0,
-   "v": 0,
-   "d": 0,
-   "setsPro": 0,
-   "setsContra": 0,
-   "pontos": 0
-  },
-  {
    "pos": 11,
-   "nome": "Marcos / Otávio",
+   "nome": "Leandrinho / David N.",
    "j": 0,
    "v": 0,
    "d": 0,
@@ -137,13 +137,46 @@
    "rodada": 3
   },
   {
-   "mesa": 3,
-   "a": "Marcos / Otávio",
-   "b": "Jackson / Daniel",
-   "rodada": 1
+   "mesa": 2,
+   "a": "Carenato / Renatinho",
+   "b": "Hugo L. / Henrique G.",
+   "rodada": 2
   }
  ],
  "resultados": [
+  {
+   "rodada": 1,
+   "a": "Marcos / Otávio",
+   "b": "Jackson / Daniel",
+   "setsA": 2,
+   "setsB": 3,
+   "parciais": [
+    [
+     11,
+     8
+    ],
+    [
+     3,
+     11
+    ],
+    [
+     12,
+     10
+    ],
+    [
+     5,
+     11
+    ],
+    [
+     9,
+     11
+    ]
+   ],
+   "vencedor": "B",
+   "wo": false,
+   "fim": "2026-12-12T14:25:06.551Z",
+   "melhorDe": 5
+  },
   {
    "rodada": 1,
    "a": "Leandro M. / João P.",
@@ -245,8 +278,8 @@
    "melhorDe": 5
   }
  ],
- "atualizadoEm": "2026-12-12T14:22:24.995Z",
- "conferidoEm": "2026-12-12T14:22:24.995Z",
+ "atualizadoEm": "2026-12-12T14:27:28.973Z",
+ "conferidoEm": "2026-12-12T14:27:28.973Z",
  "formato": "liga",
  "duplas": true,
  "classificam": 4,
