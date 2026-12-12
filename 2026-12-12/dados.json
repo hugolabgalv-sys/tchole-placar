@@ -6,7 +6,7 @@
  "data": "2026-12-12",
  "finalizado": false,
  "total": 28,
- "jogados": 9,
+ "jogados": 10,
  "classificacao": [
   {
    "pos": 1,
@@ -40,6 +40,16 @@
   },
   {
    "pos": 4,
+   "nome": "Hugo L. / Henrique G.",
+   "j": 3,
+   "v": 1,
+   "d": 2,
+   "setsPro": 4,
+   "setsContra": 6,
+   "pontos": 4
+  },
+  {
+   "pos": 5,
    "nome": "Alexandre / Bernardo",
    "j": 2,
    "v": 1,
@@ -49,7 +59,7 @@
    "pontos": 3
   },
   {
-   "pos": 5,
+   "pos": 6,
    "nome": "Jackson / Daniel",
    "j": 2,
    "v": 1,
@@ -59,33 +69,23 @@
    "pontos": 3
   },
   {
-   "pos": 6,
+   "pos": 7,
+   "nome": "Joel D. / Laís",
+   "j": 3,
+   "v": 0,
+   "d": 3,
+   "setsPro": 0,
+   "setsContra": 9,
+   "pontos": 3
+  },
+  {
+   "pos": 8,
    "nome": "Mateus M. / Daniel M.",
    "j": 1,
    "v": 1,
    "d": 0,
    "setsPro": 3,
    "setsContra": 0,
-   "pontos": 2
-  },
-  {
-   "pos": 7,
-   "nome": "Hugo L. / Henrique G.",
-   "j": 2,
-   "v": 0,
-   "d": 2,
-   "setsPro": 1,
-   "setsContra": 6,
-   "pontos": 2
-  },
-  {
-   "pos": 8,
-   "nome": "Joel D. / Laís",
-   "j": 2,
-   "v": 0,
-   "d": 2,
-   "setsPro": 0,
-   "setsContra": 6,
    "pontos": 2
   },
   {
@@ -131,9 +131,9 @@
  ],
  "emJogo": [
   {
-   "mesa": 2,
-   "a": "Hugo L. / Henrique G.",
-   "b": "Joel D. / Laís",
+   "mesa": 1,
+   "a": "Alexandre / Bernardo",
+   "b": "Jackson / Daniel",
    "rodada": 4
   },
   {
@@ -150,6 +150,31 @@
   }
  ],
  "resultados": [
+  {
+   "rodada": 4,
+   "a": "Hugo L. / Henrique G.",
+   "b": "Joel D. / Laís",
+   "setsA": 3,
+   "setsB": 0,
+   "parciais": [
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     0
+    ],
+    [
+     11,
+     4
+    ]
+   ],
+   "vencedor": "A",
+   "wo": false,
+   "fim": "2026-12-12T15:06:16.249Z",
+   "melhorDe": 5
+  },
   {
    "rodada": 2,
    "a": "Leandrinho / David N.",
@@ -392,8 +417,8 @@
    "melhorDe": 5
   }
  ],
- "atualizadoEm": "2026-12-12T15:02:49.904Z",
- "conferidoEm": "2026-12-12T15:02:49.904Z",
+ "atualizadoEm": "2026-12-12T15:07:54.348Z",
+ "conferidoEm": "2026-12-12T15:07:54.348Z",
  "formato": "liga",
  "duplas": true,
  "classificam": 4,
