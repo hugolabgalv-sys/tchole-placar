@@ -129,10 +129,35 @@
    "pontos": 0
   }
  ],
- "emJogo": [],
+ "emJogo": [
+  {
+   "mesa": 1,
+   "a": "Carlos V. / David V.",
+   "b": "Alexandre / Bernardo",
+   "rodada": 1
+  },
+  {
+   "mesa": 2,
+   "a": "Hugo L. / Henrique G.",
+   "b": "Mateus M. / Daniel M.",
+   "rodada": 1
+  },
+  {
+   "mesa": 3,
+   "a": "Marcos / Otávio",
+   "b": "Jackson / Daniel",
+   "rodada": 1
+  },
+  {
+   "mesa": 5,
+   "a": "Leandro M. / João P.",
+   "b": "Ramón / Márcio",
+   "rodada": 1
+  }
+ ],
  "resultados": [],
- "atualizadoEm": "2026-12-12T13:42:03.480Z",
- "conferidoEm": "2026-12-12T13:42:03.480Z",
+ "atualizadoEm": "2026-12-12T13:57:08.405Z",
+ "conferidoEm": "2026-12-12T13:57:08.405Z",
  "formato": "liga",
  "duplas": true,
  "classificam": 4,
