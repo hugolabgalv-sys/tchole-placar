@@ -5,7 +5,7 @@
  "local": "TM Minas - Via Shopping",
  "data": "2026-12-12",
  "finalizado": false,
- "total": 28,
+ "total": 27,
  "jogados": 26,
  "classificacao": [
   {
@@ -129,7 +129,15 @@
    "pontos": 4
   }
  ],
- "emJogo": [],
+ "emJogo": [
+  {
+   "mesa": 1,
+   "a": "Leandrinho / David N.",
+   "b": "Alexandre / Bernardo",
+   "rodada": null,
+   "fase": "Final"
+  }
+ ],
  "resultados": [
   {
    "rodada": 2,
@@ -784,12 +792,12 @@
    "melhorDe": 5
   }
  ],
- "atualizadoEm": "2026-12-12T17:24:16.140Z",
- "conferidoEm": "2026-12-12T17:24:16.140Z",
+ "atualizadoEm": "2026-12-12T17:29:20.498Z",
+ "conferidoEm": "2026-12-12T17:29:20.498Z",
  "formato": "liga",
  "duplas": true,
  "classificam": 4,
- "disputa3o": true,
+ "disputa3o": false,
  "mataMata": [
   {
    "fase": "Semifinal",
@@ -852,23 +860,10 @@
    "melhorDe": 5
   },
   {
-   "fase": "3º lugar",
-   "a": "Ramón / Márcio",
-   "b": "Mateus M. / Daniel M.",
-   "estado": "previsto",
-   "mesa": 2,
-   "setsA": 0,
-   "setsB": 0,
-   "parciais": [],
-   "vencedor": null,
-   "wo": false,
-   "melhorDe": 5
-  },
-  {
    "fase": "Final",
    "a": "Leandrinho / David N.",
    "b": "Alexandre / Bernardo",
-   "estado": "previsto",
+   "estado": "em_jogo",
    "mesa": 1,
    "setsA": 0,
    "setsB": 0,
