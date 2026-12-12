@@ -6,7 +6,7 @@
  "data": "2026-12-12",
  "finalizado": false,
  "total": 28,
- "jogados": 22,
+ "jogados": 23,
  "classificacao": [
   {
    "pos": 1,
@@ -80,6 +80,16 @@
   },
   {
    "pos": 8,
+   "nome": "Adalberto / Léo",
+   "j": 3,
+   "v": 2,
+   "d": 1,
+   "setsPro": 6,
+   "setsContra": 5,
+   "pontos": 5
+  },
+  {
+   "pos": 9,
    "nome": "Marcos / Otávio",
    "j": 4,
    "v": 1,
@@ -89,7 +99,7 @@
    "pontos": 5
   },
   {
-   "pos": 9,
+   "pos": 10,
    "nome": "Hugo L. / Henrique G.",
    "j": 4,
    "v": 1,
@@ -99,8 +109,8 @@
    "pontos": 5
   },
   {
-   "pos": 10,
-   "nome": "Joel D. / Laís",
+   "pos": 11,
+   "nome": "Leandro M. / João P.",
    "j": 4,
    "v": 0,
    "d": 4,
@@ -109,35 +119,50 @@
    "pontos": 4
   },
   {
-   "pos": 11,
-   "nome": "Adalberto / Léo",
-   "j": 2,
-   "v": 1,
-   "d": 1,
-   "setsPro": 3,
-   "setsContra": 5,
-   "pontos": 3
-  },
-  {
    "pos": 12,
-   "nome": "Leandro M. / João P.",
-   "j": 3,
+   "nome": "Joel D. / Laís",
+   "j": 4,
    "v": 0,
-   "d": 3,
+   "d": 4,
    "setsPro": 0,
-   "setsContra": 9,
-   "pontos": 3
+   "setsContra": 12,
+   "pontos": 4
   }
  ],
  "emJogo": [
   {
    "mesa": 1,
-   "a": "Leandro M. / João P.",
-   "b": "Adalberto / Léo",
-   "rodada": 4
+   "a": "Adalberto / Léo",
+   "b": "Mateus M. / Daniel M.",
+   "rodada": 2
   }
  ],
  "resultados": [
+  {
+   "rodada": 4,
+   "a": "Leandro M. / João P.",
+   "b": "Adalberto / Léo",
+   "setsA": 0,
+   "setsB": 3,
+   "parciais": [
+    [
+     9,
+     11
+    ],
+    [
+     5,
+     11
+    ],
+    [
+     1,
+     11
+    ]
+   ],
+   "vencedor": "B",
+   "wo": false,
+   "fim": "2026-12-12T16:34:26.354Z",
+   "melhorDe": 5
+  },
   {
    "rodada": 2,
    "a": "Carlos V. / David V.",
@@ -737,8 +762,8 @@
    "melhorDe": 5
   }
  ],
- "atualizadoEm": "2026-12-12T16:33:54.591Z",
- "conferidoEm": "2026-12-12T16:33:54.591Z",
+ "atualizadoEm": "2026-12-12T16:38:58.550Z",
+ "conferidoEm": "2026-12-12T16:38:58.550Z",
  "formato": "liga",
  "duplas": true,
  "classificam": 4,
