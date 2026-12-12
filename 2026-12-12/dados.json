@@ -131,6 +131,18 @@
  ],
  "emJogo": [
   {
+   "mesa": 1,
+   "a": "Leandro M. / João P.",
+   "b": "Alexandre / Bernardo",
+   "rodada": 2
+  },
+  {
+   "mesa": 2,
+   "a": "Joel D. / Laís",
+   "b": "Jackson / Daniel",
+   "rodada": 3
+  },
+  {
    "mesa": 3,
    "a": "Ramón / Márcio",
    "b": "Mateus M. / Daniel M.",
@@ -614,8 +626,8 @@
    "melhorDe": 5
   }
  ],
- "atualizadoEm": "2026-12-12T15:53:27.965Z",
- "conferidoEm": "2026-12-12T15:53:27.965Z",
+ "atualizadoEm": "2026-12-12T15:58:32.178Z",
+ "conferidoEm": "2026-12-12T15:58:32.178Z",
  "formato": "liga",
  "duplas": true,
  "classificam": 4,
