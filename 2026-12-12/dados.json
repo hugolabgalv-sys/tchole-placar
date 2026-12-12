@@ -131,6 +131,12 @@
  ],
  "emJogo": [
   {
+   "mesa": 2,
+   "a": "Adalberto / Léo",
+   "b": "Hugo L. / Henrique G.",
+   "rodada": 3
+  },
+  {
    "mesa": 3,
    "a": "Marcos / Otávio",
    "b": "Ramón / Márcio",
@@ -519,8 +525,8 @@
    "melhorDe": 5
   }
  ],
- "atualizadoEm": "2026-12-12T15:28:11.052Z",
- "conferidoEm": "2026-12-12T15:28:11.052Z",
+ "atualizadoEm": "2026-12-12T15:33:15.119Z",
+ "conferidoEm": "2026-12-12T15:33:15.119Z",
  "formato": "liga",
  "duplas": true,
  "classificam": 4,
