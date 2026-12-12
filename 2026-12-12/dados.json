@@ -6,10 +6,20 @@
  "data": "2026-12-12",
  "finalizado": false,
  "total": 28,
- "jogados": 13,
+ "jogados": 14,
  "classificacao": [
   {
    "pos": 1,
+   "nome": "Leandrinho / David N.",
+   "j": 3,
+   "v": 3,
+   "d": 0,
+   "setsPro": 9,
+   "setsContra": 1,
+   "pontos": 6
+  },
+  {
+   "pos": 2,
    "nome": "Alexandre / Bernardo",
    "j": 3,
    "v": 2,
@@ -19,7 +29,7 @@
    "pontos": 5
   },
   {
-   "pos": 2,
+   "pos": 3,
    "nome": "Ramón / Márcio",
    "j": 2,
    "v": 2,
@@ -29,18 +39,8 @@
    "pontos": 4
   },
   {
-   "pos": 3,
-   "nome": "Carenato / Renatinho",
-   "j": 2,
-   "v": 2,
-   "d": 0,
-   "setsPro": 6,
-   "setsContra": 1,
-   "pontos": 4
-  },
-  {
    "pos": 4,
-   "nome": "Leandrinho / David N.",
+   "nome": "Carenato / Renatinho",
    "j": 2,
    "v": 2,
    "d": 0,
@@ -121,29 +121,54 @@
   {
    "pos": 12,
    "nome": "Adalberto / Léo",
-   "j": 0,
+   "j": 1,
    "v": 0,
-   "d": 0,
+   "d": 1,
    "setsPro": 0,
-   "setsContra": 0,
-   "pontos": 0
+   "setsContra": 3,
+   "pontos": 1
   }
  ],
  "emJogo": [
-  {
-   "mesa": 2,
-   "a": "Adalberto / Léo",
-   "b": "Leandrinho / David N.",
-   "rodada": 1
-  },
   {
    "mesa": 3,
    "a": "Marcos / Otávio",
    "b": "Ramón / Márcio",
    "rodada": 4
+  },
+  {
+   "mesa": 4,
+   "a": "Carlos V. / David V.",
+   "b": "Carenato / Renatinho",
+   "rodada": 3
   }
  ],
  "resultados": [
+  {
+   "rodada": 1,
+   "a": "Adalberto / Léo",
+   "b": "Leandrinho / David N.",
+   "setsA": 0,
+   "setsB": 3,
+   "parciais": [
+    [
+     5,
+     11
+    ],
+    [
+     6,
+     11
+    ],
+    [
+     9,
+     11
+    ]
+   ],
+   "vencedor": "B",
+   "wo": false,
+   "fim": "2026-12-12T15:24:44.959Z",
+   "melhorDe": 5
+  },
   {
    "rodada": 4,
    "a": "Alexandre / Bernardo",
@@ -494,8 +519,8 @@
    "melhorDe": 5
   }
  ],
- "atualizadoEm": "2026-12-12T15:23:06.555Z",
- "conferidoEm": "2026-12-12T15:23:06.555Z",
+ "atualizadoEm": "2026-12-12T15:28:11.052Z",
+ "conferidoEm": "2026-12-12T15:28:11.052Z",
  "formato": "liga",
  "duplas": true,
  "classificam": 4,
