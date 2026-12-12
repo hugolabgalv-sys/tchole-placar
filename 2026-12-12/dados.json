@@ -129,7 +129,20 @@
    "pontos": 2
   }
  ],
- "emJogo": [],
+ "emJogo": [
+  {
+   "mesa": 3,
+   "a": "Ramón / Márcio",
+   "b": "Mateus M. / Daniel M.",
+   "rodada": 3
+  },
+  {
+   "mesa": 4,
+   "a": "Carenato / Renatinho",
+   "b": "Leandrinho / David N.",
+   "rodada": 4
+  }
+ ],
  "resultados": [
   {
    "rodada": 3,
@@ -601,8 +614,8 @@
    "melhorDe": 5
   }
  ],
- "atualizadoEm": "2026-12-12T15:48:23.638Z",
- "conferidoEm": "2026-12-12T15:48:23.638Z",
+ "atualizadoEm": "2026-12-12T15:53:27.965Z",
+ "conferidoEm": "2026-12-12T15:53:27.965Z",
  "formato": "liga",
  "duplas": true,
  "classificam": 4,
