@@ -137,6 +137,12 @@
    "rodada": 4
   },
   {
+   "mesa": 2,
+   "a": "Adalberto / Léo",
+   "b": "Leandrinho / David N.",
+   "rodada": 1
+  },
+  {
    "mesa": 3,
    "a": "Leandro M. / João P.",
    "b": "Marcos / Otávio",
@@ -417,8 +423,8 @@
    "melhorDe": 5
   }
  ],
- "atualizadoEm": "2026-12-12T15:07:54.348Z",
- "conferidoEm": "2026-12-12T15:07:54.348Z",
+ "atualizadoEm": "2026-12-12T15:12:58.342Z",
+ "conferidoEm": "2026-12-12T15:12:58.342Z",
  "formato": "liga",
  "duplas": true,
  "classificam": 4,
