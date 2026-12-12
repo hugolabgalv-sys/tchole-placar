@@ -1,0 +1,142 @@
+{
+ "id": "648e9f61-d09a-473c-9bf4-bbc2aa1ba104",
+ "torneioId": "4bcfd430-b0b2-4258-917a-a41dc24549b5",
+ "nome": "1° Torneio Pais & Filhos - Duplas",
+ "local": "TM Minas - Via Shopping",
+ "data": "2026-12-12",
+ "finalizado": false,
+ "total": 28,
+ "jogados": 0,
+ "classificacao": [
+  {
+   "pos": 1,
+   "nome": "Carlos V. / David V.",
+   "j": 0,
+   "v": 0,
+   "d": 0,
+   "setsPro": 0,
+   "setsContra": 0,
+   "pontos": 0
+  },
+  {
+   "pos": 2,
+   "nome": "Leandrinho / David N.",
+   "j": 0,
+   "v": 0,
+   "d": 0,
+   "setsPro": 0,
+   "setsContra": 0,
+   "pontos": 0
+  },
+  {
+   "pos": 3,
+   "nome": "Ramón / Márcio",
+   "j": 0,
+   "v": 0,
+   "d": 0,
+   "setsPro": 0,
+   "setsContra": 0,
+   "pontos": 0
+  },
+  {
+   "pos": 4,
+   "nome": "Joel D. / Laís",
+   "j": 0,
+   "v": 0,
+   "d": 0,
+   "setsPro": 0,
+   "setsContra": 0,
+   "pontos": 0
+  },
+  {
+   "pos": 5,
+   "nome": "Jackson / Daniel",
+   "j": 0,
+   "v": 0,
+   "d": 0,
+   "setsPro": 0,
+   "setsContra": 0,
+   "pontos": 0
+  },
+  {
+   "pos": 6,
+   "nome": "Mateus M. / Daniel M.",
+   "j": 0,
+   "v": 0,
+   "d": 0,
+   "setsPro": 0,
+   "setsContra": 0,
+   "pontos": 0
+  },
+  {
+   "pos": 7,
+   "nome": "Alexandre / Bernardo",
+   "j": 0,
+   "v": 0,
+   "d": 0,
+   "setsPro": 0,
+   "setsContra": 0,
+   "pontos": 0
+  },
+  {
+   "pos": 8,
+   "nome": "Hugo L. / Henrique G.",
+   "j": 0,
+   "v": 0,
+   "d": 0,
+   "setsPro": 0,
+   "setsContra": 0,
+   "pontos": 0
+  },
+  {
+   "pos": 9,
+   "nome": "Marcos / Otávio",
+   "j": 0,
+   "v": 0,
+   "d": 0,
+   "setsPro": 0,
+   "setsContra": 0,
+   "pontos": 0
+  },
+  {
+   "pos": 10,
+   "nome": "Carenato / Renatinho",
+   "j": 0,
+   "v": 0,
+   "d": 0,
+   "setsPro": 0,
+   "setsContra": 0,
+   "pontos": 0
+  },
+  {
+   "pos": 11,
+   "nome": "Leandro M. / João P.",
+   "j": 0,
+   "v": 0,
+   "d": 0,
+   "setsPro": 0,
+   "setsContra": 0,
+   "pontos": 0
+  },
+  {
+   "pos": 12,
+   "nome": "Adalberto / Léo",
+   "j": 0,
+   "v": 0,
+   "d": 0,
+   "setsPro": 0,
+   "setsContra": 0,
+   "pontos": 0
+  }
+ ],
+ "emJogo": [],
+ "resultados": [],
+ "atualizadoEm": "2026-12-12T13:42:03.480Z",
+ "conferidoEm": "2026-12-12T13:42:03.480Z",
+ "formato": "liga",
+ "duplas": true,
+ "classificam": 4,
+ "disputa3o": true,
+ "mataMata": [],
+ "podio": []
+}
