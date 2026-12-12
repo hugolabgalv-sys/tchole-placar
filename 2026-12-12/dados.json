@@ -6,7 +6,7 @@
  "data": "2026-12-12",
  "finalizado": false,
  "total": 28,
- "jogados": 8,
+ "jogados": 9,
  "classificacao": [
   {
    "pos": 1,
@@ -30,6 +30,16 @@
   },
   {
    "pos": 3,
+   "nome": "Leandrinho / David N.",
+   "j": 2,
+   "v": 2,
+   "d": 0,
+   "setsPro": 6,
+   "setsContra": 1,
+   "pontos": 4
+  },
+  {
+   "pos": 4,
    "nome": "Alexandre / Bernardo",
    "j": 2,
    "v": 1,
@@ -39,33 +49,23 @@
    "pontos": 3
   },
   {
-   "pos": 4,
+   "pos": 5,
+   "nome": "Jackson / Daniel",
+   "j": 2,
+   "v": 1,
+   "d": 1,
+   "setsPro": 4,
+   "setsContra": 5,
+   "pontos": 3
+  },
+  {
+   "pos": 6,
    "nome": "Mateus M. / Daniel M.",
    "j": 1,
    "v": 1,
    "d": 0,
    "setsPro": 3,
    "setsContra": 0,
-   "pontos": 2
-  },
-  {
-   "pos": 5,
-   "nome": "Leandrinho / David N.",
-   "j": 1,
-   "v": 1,
-   "d": 0,
-   "setsPro": 3,
-   "setsContra": 0,
-   "pontos": 2
-  },
-  {
-   "pos": 6,
-   "nome": "Jackson / Daniel",
-   "j": 1,
-   "v": 1,
-   "d": 0,
-   "setsPro": 3,
-   "setsContra": 2,
    "pontos": 2
   },
   {
@@ -131,12 +131,6 @@
  ],
  "emJogo": [
   {
-   "mesa": 1,
-   "a": "Leandrinho / David N.",
-   "b": "Jackson / Daniel",
-   "rodada": 2
-  },
-  {
    "mesa": 2,
    "a": "Hugo L. / Henrique G.",
    "b": "Joel D. / Laís",
@@ -156,6 +150,35 @@
   }
  ],
  "resultados": [
+  {
+   "rodada": 2,
+   "a": "Leandrinho / David N.",
+   "b": "Jackson / Daniel",
+   "setsA": 3,
+   "setsB": 1,
+   "parciais": [
+    [
+     11,
+     3
+    ],
+    [
+     11,
+     4
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     11,
+     7
+    ]
+   ],
+   "vencedor": "A",
+   "wo": false,
+   "fim": "2026-12-12T15:01:07.009Z",
+   "melhorDe": 5
+  },
   {
    "rodada": 2,
    "a": "Ramón / Márcio",
@@ -369,8 +392,8 @@
    "melhorDe": 5
   }
  ],
- "atualizadoEm": "2026-12-12T14:57:45.696Z",
- "conferidoEm": "2026-12-12T14:57:45.696Z",
+ "atualizadoEm": "2026-12-12T15:02:49.904Z",
+ "conferidoEm": "2026-12-12T15:02:49.904Z",
  "formato": "liga",
  "duplas": true,
  "classificam": 4,
