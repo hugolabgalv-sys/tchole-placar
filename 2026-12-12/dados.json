@@ -6,7 +6,7 @@
  "data": "2026-12-12",
  "finalizado": false,
  "total": 28,
- "jogados": 23,
+ "jogados": 24,
  "classificacao": [
   {
    "pos": 1,
@@ -30,6 +30,16 @@
   },
   {
    "pos": 3,
+   "nome": "Mateus M. / Daniel M.",
+   "j": 4,
+   "v": 3,
+   "d": 1,
+   "setsPro": 11,
+   "setsContra": 5,
+   "pontos": 7
+  },
+  {
+   "pos": 4,
    "nome": "Ramón / Márcio",
    "j": 4,
    "v": 3,
@@ -39,7 +49,7 @@
    "pontos": 7
   },
   {
-   "pos": 4,
+   "pos": 5,
    "nome": "Carlos V. / David V.",
    "j": 4,
    "v": 3,
@@ -49,7 +59,7 @@
    "pontos": 7
   },
   {
-   "pos": 5,
+   "pos": 6,
    "nome": "Carenato / Renatinho",
    "j": 4,
    "v": 2,
@@ -59,7 +69,7 @@
    "pontos": 6
   },
   {
-   "pos": 6,
+   "pos": 7,
    "nome": "Jackson / Daniel",
    "j": 4,
    "v": 2,
@@ -69,24 +79,14 @@
    "pontos": 6
   },
   {
-   "pos": 7,
-   "nome": "Mateus M. / Daniel M.",
-   "j": 3,
-   "v": 2,
-   "d": 1,
-   "setsPro": 8,
-   "setsContra": 4,
-   "pontos": 5
-  },
-  {
    "pos": 8,
    "nome": "Adalberto / Léo",
-   "j": 3,
+   "j": 4,
    "v": 2,
-   "d": 1,
-   "setsPro": 6,
-   "setsContra": 5,
-   "pontos": 5
+   "d": 2,
+   "setsPro": 7,
+   "setsContra": 8,
+   "pontos": 6
   },
   {
    "pos": 9,
@@ -129,15 +129,37 @@
    "pontos": 4
   }
  ],
- "emJogo": [
+ "emJogo": [],
+ "resultados": [
   {
-   "mesa": 1,
+   "rodada": 2,
    "a": "Adalberto / Léo",
    "b": "Mateus M. / Daniel M.",
-   "rodada": 2
-  }
- ],
- "resultados": [
+   "setsA": 1,
+   "setsB": 3,
+   "parciais": [
+    [
+     1,
+     11
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     4,
+     11
+    ],
+    [
+     3,
+     11
+    ]
+   ],
+   "vencedor": "B",
+   "wo": false,
+   "fim": "2026-12-12T16:49:50.956Z",
+   "melhorDe": 5
+  },
   {
    "rodada": 4,
    "a": "Leandro M. / João P.",
@@ -762,12 +784,65 @@
    "melhorDe": 5
   }
  ],
- "atualizadoEm": "2026-12-12T16:38:58.550Z",
- "conferidoEm": "2026-12-12T16:38:58.550Z",
+ "atualizadoEm": "2026-12-12T16:54:03.118Z",
+ "conferidoEm": "2026-12-12T16:54:03.118Z",
  "formato": "liga",
  "duplas": true,
  "classificam": 4,
  "disputa3o": true,
- "mataMata": [],
+ "mataMata": [
+  {
+   "fase": "Semifinal",
+   "a": "Leandrinho / David N.",
+   "b": "Ramón / Márcio",
+   "estado": "previsto",
+   "mesa": 1,
+   "setsA": 0,
+   "setsB": 0,
+   "parciais": [],
+   "vencedor": null,
+   "wo": false,
+   "melhorDe": 5
+  },
+  {
+   "fase": "Semifinal",
+   "a": "Mateus M. / Daniel M.",
+   "b": "Alexandre / Bernardo",
+   "estado": "previsto",
+   "mesa": 2,
+   "setsA": 0,
+   "setsB": 0,
+   "parciais": [],
+   "vencedor": null,
+   "wo": false,
+   "melhorDe": 5
+  },
+  {
+   "fase": "3º lugar",
+   "a": null,
+   "b": null,
+   "estado": "previsto",
+   "mesa": null,
+   "setsA": 0,
+   "setsB": 0,
+   "parciais": [],
+   "vencedor": null,
+   "wo": false,
+   "melhorDe": 5
+  },
+  {
+   "fase": "Final",
+   "a": null,
+   "b": null,
+   "estado": "previsto",
+   "mesa": null,
+   "setsA": 0,
+   "setsB": 0,
+   "parciais": [],
+   "vencedor": null,
+   "wo": false,
+   "melhorDe": 5
+  }
+ ],
  "podio": []
 }
