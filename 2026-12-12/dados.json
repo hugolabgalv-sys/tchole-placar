@@ -6,7 +6,7 @@
  "data": "2026-12-12",
  "finalizado": false,
  "total": 28,
- "jogados": 25,
+ "jogados": 26,
  "classificacao": [
   {
    "pos": 1,
@@ -129,15 +129,7 @@
    "pontos": 4
   }
  ],
- "emJogo": [
-  {
-   "mesa": 2,
-   "a": "Mateus M. / Daniel M.",
-   "b": "Alexandre / Bernardo",
-   "rodada": null,
-   "fase": "Semifinal"
-  }
- ],
+ "emJogo": [],
  "resultados": [
   {
    "rodada": 2,
@@ -792,8 +784,8 @@
    "melhorDe": 5
   }
  ],
- "atualizadoEm": "2026-12-12T17:14:11.831Z",
- "conferidoEm": "2026-12-12T17:14:11.831Z",
+ "atualizadoEm": "2026-12-12T17:24:16.140Z",
+ "conferidoEm": "2026-12-12T17:24:16.140Z",
  "formato": "liga",
  "duplas": true,
  "classificam": 4,
@@ -829,21 +821,42 @@
    "fase": "Semifinal",
    "a": "Mateus M. / Daniel M.",
    "b": "Alexandre / Bernardo",
-   "estado": "em_jogo",
-   "mesa": 2,
-   "setsA": 0,
-   "setsB": 0,
-   "parciais": [],
-   "vencedor": null,
+   "estado": "encerrado",
+   "mesa": null,
+   "setsA": 2,
+   "setsB": 3,
+   "parciais": [
+    [
+     11,
+     8
+    ],
+    [
+     4,
+     11
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     5,
+     11
+    ]
+   ],
+   "vencedor": "B",
    "wo": false,
    "melhorDe": 5
   },
   {
    "fase": "3º lugar",
    "a": "Ramón / Márcio",
-   "b": null,
+   "b": "Mateus M. / Daniel M.",
    "estado": "previsto",
-   "mesa": null,
+   "mesa": 2,
    "setsA": 0,
    "setsB": 0,
    "parciais": [],
@@ -854,9 +867,9 @@
   {
    "fase": "Final",
    "a": "Leandrinho / David N.",
-   "b": null,
+   "b": "Alexandre / Bernardo",
    "estado": "previsto",
-   "mesa": null,
+   "mesa": 1,
    "setsA": 0,
    "setsB": 0,
    "parciais": [],
